@@ -1,0 +1,4 @@
+id,name,type,project_id
+1,GPT-4,LLM,1
+2,ResNet,CNN,3
+3,BERT,LLM,2
